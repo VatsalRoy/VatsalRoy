@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="384" viewBox="0 0 1200 384">
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+  </style>
+  <rect x=".5" y=".5" width="1199" height="383" rx="20" fill="#0b1220" stroke="#24324f"/>
+  <rect x="44" y="40" width="4" height="304" rx="2" fill="#38bdf8"/>
+    <text x="84" y="70" class="sans" font-size="27"><tspan fill="#e6edf3">I&#x27;m an AI/ML engineer in New York who builds LLM systems and then checks</tspan></text>
+  <text x="84" y="108" class="sans" font-size="27"><tspan fill="#e6edf3">them the way a customer would: </tspan><tspan fill="#7dd3fc" font-weight="700">by the answer they produce, not by how</tspan></text>
+  <text x="84" y="146" class="sans" font-size="27"><tspan fill="#7dd3fc" font-weight="700">confident they sound.</tspan></text>
+  <text x="84" y="202" class="sans" font-size="21"><tspan fill="#94a3b8">One question runs through my pinned projects: </tspan><tspan fill="#e6edf3" font-weight="700">does this AI still hold up when real money or real</tspan></text>
+  <text x="84" y="234" class="sans" font-size="21"><tspan fill="#e6edf3" font-weight="700">data is on the line? </tspan><tspan fill="#94a3b8">I&#x27;ve trained code models from scratch to test which training method actually fills</tspan></text>
+  <text x="84" y="266" class="sans" font-size="21"><tspan fill="#94a3b8">gaps in code, turned a jet-engine failure forecast into a maintenance product judged in dollars, and built</tspan></text>
+  <text x="84" y="298" class="sans" font-size="21"><tspan fill="#94a3b8">the evals and quality gates that catch text-to-SQL, compressed models and agents when they quietly get</tspan></text>
+  <text x="84" y="330" class="sans" font-size="21"><tspan fill="#94a3b8">it wrong. Each one ships with a live demo or a reproducible run, the numbers, and its honest limits.</tspan></text>
+</svg>

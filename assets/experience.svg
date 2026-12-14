@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="466" viewBox="0 0 1200 466">
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+  </style>
+  <rect x=".5" y=".5" width="1199" height="465" rx="20" fill="#0b1220" stroke="#24324f"/>
+  <line x1="70" y1="56" x2="70" y2="316" stroke="#24324f" stroke-width="2" stroke-dasharray="4 6"/>
+  <circle cx="70" cy="56" r="11" fill="#0b1220" stroke="#34d399" stroke-width="3"/><circle cx="70" cy="56" r="4" fill="#34d399"/><circle cx="70" cy="186" r="11" fill="#0b1220" stroke="#38bdf8" stroke-width="3"/><circle cx="70" cy="186" r="4" fill="#38bdf8"/><circle cx="70" cy="316" r="11" fill="#0b1220" stroke="#a78bfa" stroke-width="3"/><circle cx="70" cy="316" r="4" fill="#a78bfa"/>
+    <text x="110" y="64" class="sans" font-size="25" font-weight="800" fill="#f8fafc">Community Dreams Foundation</text>
+  <g transform="translate(538,42)"><rect width="95" height="28" rx="14" fill="#34d399" fill-opacity=".12" stroke="#34d399" stroke-opacity=".5"/><text x="14" y="19" class="mono" font-size="15" fill="#34d399">current</text></g>
+  <text x="110" y="100" class="sans" font-size="20"><tspan fill="#94a3b8">Anomaly detection in customer behavioral-data pipelines; A/B results turned into self-serve dashboards that</tspan></text>
+  <text x="110" y="130" class="sans" font-size="20"><tspan fill="#94a3b8">product teams use.</tspan></text>
+  <text x="110" y="194" class="sans" font-size="25" font-weight="800" fill="#f8fafc">NMR Infotech</text>
+  <text x="110" y="230" class="sans" font-size="20"><tspan fill="#94a3b8">Standardized feature-engineering frameworks across 8+ client projects (</tspan><tspan fill="#38bdf8" font-weight="700">−25% model dev time</tspan><tspan fill="#94a3b8">);</tspan></text>
+  <text x="110" y="260" class="sans" font-size="20"><tspan fill="#94a3b8">automated drift monitoring and rollback kept production ML at </tspan><tspan fill="#38bdf8" font-weight="700">99.2% uptime</tspan><tspan fill="#94a3b8">.</tspan></text>
+  <text x="110" y="324" class="sans" font-size="25" font-weight="800" fill="#f8fafc">Full-stack developer</text>
+  <g transform="translate(389,302)"><rect width="172" height="28" rx="14" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="14" y="19" class="mono" font-size="15" fill="#a78bfa">where I started</text></g>
+  <text x="110" y="360" class="sans" font-size="20"><tspan fill="#94a3b8">React, Node.js and REST APIs, the foundation that lets me ship AI end to end.</tspan></text>
+  <line x1="56" y1="396" x2="1144" y2="396" stroke="#1e293b"/>
+  <text x="56" y="430" class="sans" font-size="19" fill="#94a3b8">🎓 <tspan fill="#e6edf3" font-weight="700">M.S. Computer Science</tspan>, Long Island University, Brooklyn  ·  <tspan fill="#e6edf3" font-weight="700">B.S. Computer Engineering</tspan>, Gujarat Technological University</text>
+</svg>

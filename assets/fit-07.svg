@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152">
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+  </style>
+  <rect x=".5" y=".5" width="1199" height="151" rx="16" fill="#0b1220" stroke="#24324f"/>
+  <rect x="0" y="16" width="5" height="120" rx="2.5" fill="#34d399"/>
+  <text x="32" y="52" class="mono" font-size="18" font-weight="700" fill="#34d399">07</text>
+  <line x1="436" y1="24" x2="436" y2="128" stroke="#1e293b"/>
+  <text x="436" y="83" text-anchor="middle" class="sans" font-size="20" fill="#34d399">→</text>
+    <text x="92" y="54" class="sans" font-size="23" font-weight="700" fill="#f8fafc">Keep sensitive data out of</text>
+  <text x="92" y="84" class="sans" font-size="23" font-weight="700" fill="#f8fafc">AI tools</text>
+  <text x="470" y="50" class="sans" font-size="19" fill="#94a3b8">Built a detector that redacts PII and credentials before a prompt leaves the</text>
+  <text x="470" y="78" class="sans" font-size="19" fill="#94a3b8">company, with a live demo</text>
+  <g transform="translate(470,98)"><rect width="292" height="30" rx="15" fill="#34d399" fill-opacity=".12" stroke="#34d399" stroke-opacity=".55"/><text x="16" y="20" class="mono" font-size="15" fill="#34d399">shadow-ai-privacy-auditor ↗</text></g>
+</svg>

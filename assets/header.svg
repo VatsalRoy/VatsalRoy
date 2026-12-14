@@ -1,74 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b16"/><stop offset="1" stop-color="#0d1630"/></linearGradient>
-    <radialGradient id="a1" cx=".18" cy=".05" r=".55"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".22"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
-    <radialGradient id="a2" cx=".62" cy="1" r=".6"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".22"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
-    <radialGradient id="fade" cx=".3" cy=".5" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-    <mask id="gm"><rect width="1200" height="380" fill="url(#fade)"/></mask>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#334155"/></pattern>
-    <linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#e0f2fe"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
-    <clipPath id="c"><rect width="1200" height="380" rx="24"/></clipPath>
-    <style>
-    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
-    .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
-    .ln{animation:ln .45s ease-out both}
-    @keyframes ln{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
-    .cur{animation:blink 1s steps(1) infinite}
-    @keyframes blink{50%{opacity:0}}
-    .in{animation:in .8s ease-out both}.i2{animation-delay:.15s}.i3{animation-delay:.3s}.i4{animation-delay:.45s}
-    @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-    .drift{animation:drift 9s ease-in-out infinite alternate}
-    @keyframes drift{to{transform:translate(40px,10px)}}
-    </style>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05060f"/><stop offset=".7" stop-color="#0a0f24"/><stop offset="1" stop-color="#061219"/></linearGradient>
+    <radialGradient id="sun" gradientUnits="userSpaceOnUse" cx="894.0" cy="190.0" r="520"><stop offset="0" stop-color="#7c3aed" stop-opacity=".26"/><stop offset=".45" stop-color="#0ea5e9" stop-opacity=".10"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+    <linearGradient id="wg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="low" gradientUnits="userSpaceOnUse" cx="300" cy="480" r="520"><stop offset="0" stop-color="#14b8a6" stop-opacity=".20"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#334155"/></pattern>
+    <radialGradient id="dfade" gradientUnits="userSpaceOnUse" cx="260" cy="120" r="520"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="dm"><rect width="1200" height="420" fill="url(#dfade)"/></mask>
+    <filter id="soft" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation=".4"/></filter>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".07"/><stop offset=".25" stop-color="#ffffff" stop-opacity=".02"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/><stop offset="1" stop-color="#5eead4" stop-opacity=".3"/></linearGradient>
+    <linearGradient id="prog" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity=".55"/></filter>
+    <clipPath id="clip"><rect width="1200" height="420" rx="24"/></clipPath>
   </defs>
-  <g clip-path="url(#c)">
-    <rect width="1200" height="380" fill="url(#bg)"/>
-    <rect width="1200" height="380" fill="url(#grid)" mask="url(#gm)" opacity=".6"/>
-    <rect width="1200" height="380" fill="url(#a1)" class="drift"/>
-    <rect width="1200" height="380" fill="url(#a2)"/>
-  </g>
-  <rect x=".5" y=".5" width="1199" height="379" rx="24" fill="none" stroke="#24324f"/>
+  <g clip-path="url(#clip)">
+  <rect width="1200" height="420" fill="url(#sky)"/>
+  <rect width="1200" height="420" fill="url(#sun)"/>
+  <rect width="1200" height="420" fill="url(#low)"/>
+  <rect width="1200" height="420" fill="url(#dots)" mask="url(#dm)"/>
+  <g filter="url(#soft)"><path d="M-400 333.2 L-380 332.8 L-360 332.6 L-340 332.2 L-320 331.6 L-300 330.5 L-280 328.9 L-260 326.8 L-240 324.4 L-220 321.8 L-200 319.4 L-180 317.3 L-160 315.9 L-140 315.5 L-120 316.2 L-100 318.2 L-80 321.5 L-60 325.9 L-40 331.3 L-20 337.5 L0 344.0 L20 350.5 L40 356.7 L60 362.1 L80 366.5 L100 369.8 L120 371.8 L140 372.5 L160 372.1 L180 370.7 L200 368.6 L220 366.2 L240 363.6 L260 361.2 L280 359.1 L300 357.5 L320 356.4 L340 355.8 L360 355.4 L380 355.2 L400 354.8 L420 354.1 L440 352.7 L460 350.6 L480 347.7 L500 343.9 L520 339.4 L540 334.3 L560 328.9 L580 323.6 L600 318.7 L620 314.4 L640 311.3 L660 309.4 L680 308.9 L700 309.9 L720 312.3 L740 315.9 L760 320.4 L780 325.6 L800 331.0 L820 336.4 L840 341.4 L860 345.8 L880 349.4 L900 352.1 L920 354.0 L940 355.1 L960 355.7 L980 355.9 L1000 356.1 L1020 356.5 L1040 357.2 L1060 358.3 L1080 359.9 L1100 362.0 L1120 364.4 L1140 366.8 L1160 369.1 L1180 370.9 L1200 371.9 L1220 371.9 L1240 370.8 L1260 368.4 L1280 364.7 L1300 359.9 L1320 354.2 L1340 347.9 L1360 341.4 L1380 334.9 L1400 329.0 L1420 323.8 L1440 319.8 L1460 316.9 L1480 315.4 L1500 315.1 L1520 315.9 L1540 317.6 L1560 319.9 L1580 322.5 L1600 325.2" fill="none" stroke="url(#wg)" stroke-width="1.6" stroke-opacity="0.55" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;300 0;0 0" dur="18s" repeatCount="indefinite"/></path><path d="M-400 334.0 L-380 332.6 L-360 331.5 L-340 331.0 L-320 331.2 L-300 332.2 L-280 334.3 L-260 337.3 L-240 341.4 L-220 346.4 L-200 352.1 L-180 358.5 L-160 365.3 L-140 372.2 L-120 378.9 L-100 385.3 L-80 391.0 L-60 395.8 L-40 399.6 L-20 402.2 L0 403.7 L20 403.9 L40 403.0 L60 401.2 L80 398.5 L100 395.2 L120 391.4 L140 387.6 L160 383.7 L180 380.1 L200 376.9 L220 374.2 L240 371.9 L260 370.2 L280 368.9 L300 368.0 L320 367.3 L340 366.6 L360 365.8 L380 364.7 L400 363.1 L420 361.0 L440 358.3 L460 355.0 L480 351.1 L500 346.7 L520 341.9 L540 337.1 L560 332.2 L580 327.7 L600 323.8 L620 320.6 L640 318.4 L660 317.3 L680 317.4 L700 318.8 L720 321.4 L740 325.2 L760 329.9 L780 335.5 L800 341.6 L820 348.0 L840 354.5 L860 360.8 L880 366.7 L900 371.9 L920 376.3 L940 379.9 L960 382.6 L980 384.4 L1000 385.4 L1020 385.8 L1040 385.6 L1060 385.2 L1080 384.6 L1100 384.0 L1120 383.6 L1140 383.5 L1160 383.8 L1180 384.5 L1200 385.6 L1220 386.9 L1240 388.4 L1260 389.9 L1280 391.1 L1300 392.0 L1320 392.3 L1340 391.8 L1360 390.5 L1380 388.2 L1400 384.8 L1420 380.5 L1440 375.3 L1460 369.4 L1480 362.9 L1500 356.1 L1520 349.3 L1540 342.6 L1560 336.5 L1580 331.0 L1600 326.5" fill="none" stroke="url(#wg)" stroke-width="1.2" stroke-opacity="0.4" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;-300 0;0 0" dur="24s" repeatCount="indefinite"/></path><path d="M-400 364.0 L-380 363.5 L-360 363.2 L-340 363.5 L-320 364.5 L-300 366.7 L-280 370.0 L-260 374.5 L-240 379.8 L-220 385.8 L-200 391.8 L-180 397.3 L-160 401.9 L-140 405.2 L-120 406.9 L-100 406.9 L-80 405.3 L-60 402.3 L-40 398.3 L-20 393.7 L0 389.1 L20 384.7 L40 381.1 L60 378.2 L80 376.2 L100 375.0 L120 374.2 L140 373.6 L160 372.8 L180 371.6 L200 369.7 L220 367.2 L240 364.0 L260 360.6 L280 357.1 L300 354.1 L320 352.0 L340 351.2 L360 351.8 L380 354.1 L400 357.9 L420 363.0 L440 369.0 L460 375.5 L480 381.8 L500 387.6 L520 392.3 L540 395.8 L560 397.9 L580 398.6 L600 398.2 L620 397.1 L640 395.5 L660 393.9 L680 392.6 L700 391.7 L720 391.4 L740 391.6 L760 391.9 L780 392.2 L800 392.0 L820 391.1 L840 389.1 L860 386.0 L880 381.8 L900 376.6 L920 370.8 L940 364.8 L960 359.2 L980 354.5 L1000 351.0 L1020 349.1 L1040 348.9 L1060 350.3 L1080 353.2 L1100 357.2 L1120 361.8 L1140 366.5 L1160 371.0 L1180 374.9 L1200 378.0 L1220 380.1 L1240 381.5 L1260 382.4 L1280 383.0 L1300 383.6 L1320 384.7 L1340 386.4 L1360 388.7 L1380 391.6 L1400 395.0 L1420 398.3 L1440 401.3 L1460 403.5 L1480 404.5 L1500 404.1 L1520 402.0 L1540 398.4 L1560 393.4 L1580 387.5 L1600 381.1" fill="none" stroke="url(#wg)" stroke-width="1.0" stroke-opacity="0.35" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;300 0;0 0" dur="20s" repeatCount="indefinite"/></path><path d="M-400 437.0 L-380 441.0 L-360 444.3 L-340 446.5 L-320 447.7 L-300 447.8 L-280 446.9 L-260 444.9 L-240 442.0 L-220 438.2 L-200 433.8 L-180 428.8 L-160 423.5 L-140 417.9 L-120 412.4 L-100 407.0 L-80 402.0 L-60 397.3 L-40 393.2 L-20 389.6 L0 386.7 L20 384.3 L40 382.6 L60 381.3 L80 380.4 L100 379.8 L120 379.3 L140 378.9 L160 378.5 L180 377.8 L200 376.9 L220 375.6 L240 373.9 L260 371.9 L280 369.5 L300 366.8 L320 363.9 L340 360.8 L360 357.9 L380 355.1 L400 352.6 L420 350.6 L440 349.2 L460 348.6 L480 348.9 L500 350.0 L520 352.2 L540 355.3 L560 359.3 L580 364.2 L600 369.8 L620 376.0 L640 382.7 L660 389.6 L680 396.6 L700 403.5 L720 410.0 L740 416.1 L760 421.5 L780 426.2 L800 430.0 L820 432.9 L840 434.9 L860 436.0 L880 436.2 L900 435.6 L920 434.4 L940 432.7 L960 430.5 L980 428.2 L1000 425.7 L1020 423.3 L1040 421.0 L1060 419.0 L1080 417.4 L1100 416.0 L1120 415.1 L1140 414.4 L1160 414.1 L1180 413.9 L1200 413.8 L1220 413.6 L1240 413.4 L1260 412.8 L1280 411.8 L1300 410.3 L1320 408.2 L1340 405.5 L1360 402.1 L1380 398.0 L1400 393.4 L1420 388.2 L1440 382.7 L1460 376.9 L1480 370.9 L1500 365.1 L1520 359.4 L1540 354.3 L1560 349.7 L1580 345.9 L1600 342.9" fill="none" stroke="url(#wg)" stroke-width="2.2" stroke-opacity="0.25" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;-300 0;0 0" dur="30s" repeatCount="indefinite"/></path><path d="M-400 409.1 L-380 411.8 L-360 415.6 L-340 420.0 L-320 424.6 L-300 428.9 L-280 432.2 L-260 433.8 L-240 433.6 L-220 431.4 L-200 427.5 L-180 422.4 L-160 416.7 L-140 411.1 L-120 406.2 L-100 402.4 L-80 400.0 L-60 398.8 L-40 398.5 L-20 398.8 L0 399.1 L20 399.0 L40 398.3 L60 397.0 L80 395.5 L100 394.0 L120 393.1 L140 393.3 L160 395.0 L180 398.3 L200 403.1 L220 408.9 L240 415.2 L260 421.2 L280 426.3 L300 429.9 L320 431.7 L340 431.7 L360 430.0 L380 427.3 L400 424.0 L420 420.7 L440 417.9 L460 415.8 L480 414.5 L500 413.8 L520 413.2 L540 412.3 L560 410.7 L580 408.2 L600 404.6 L620 400.4 L640 395.8 L660 391.5 L680 388.2 L700 386.4 L720 386.4 L740 388.3 L760 392.1 L780 397.1 L800 402.9 L820 408.6 L840 413.7 L860 417.7 L880 420.3 L900 421.6 L920 421.9 L940 421.6 L960 421.2 L980 421.1 L1000 421.6 L1020 422.7 L1040 424.1 L1060 425.6 L1080 426.5 L1100 426.4 L1120 424.9 L1140 421.8 L1160 417.2 L1180 411.5 L1200 405.3 L1220 399.2 L1240 394.0 L1260 390.2 L1280 388.2 L1300 388.0 L1320 389.5 L1340 392.3 L1360 395.6 L1380 399.1 L1400 402.1 L1420 404.3 L1440 405.8 L1460 406.7 L1480 407.3 L1500 408.1 L1520 409.5 L1540 411.9 L1560 415.2 L1580 419.3 L1600 423.8" fill="none" stroke="url(#wg)" stroke-width="1.0" stroke-opacity="0.3" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;300 0;0 0" dur="16s" repeatCount="indefinite"/></path><path d="M-400 449.5 L-380 443.2 L-360 436.6 L-340 429.9 L-320 423.6 L-300 417.8 L-280 412.9 L-260 408.9 L-240 406.0 L-220 404.2 L-200 403.3 L-180 403.3 L-160 403.9 L-140 404.9 L-120 406.1 L-100 407.2 L-80 408.0 L-60 408.5 L-40 408.5 L-20 408.1 L0 407.4 L20 406.5 L40 405.7 L60 405.0 L80 404.9 L100 405.5 L120 406.9 L140 409.3 L160 412.8 L180 417.3 L200 422.7 L220 428.7 L240 435.2 L260 441.7 L280 448.1 L300 454.0 L320 459.0 L340 462.9 L360 465.5 L380 466.8 L400 466.7 L420 465.3 L440 462.8 L460 459.3 L480 455.2 L500 450.7 L520 446.2 L540 441.9 L560 438.0 L580 434.6 L600 431.9 L620 429.8 L640 428.3 L660 427.3 L680 426.5 L700 425.8 L720 424.9 L740 423.7 L760 422.0 L780 419.7 L800 416.7 L820 413.2 L840 409.3 L860 405.2 L880 401.0 L900 397.2 L920 393.9 L940 391.5 L960 390.2 L980 390.1 L1000 391.4 L1020 394.0 L1040 397.9 L1060 402.9 L1080 408.8 L1100 415.3 L1120 422.0 L1140 428.7 L1160 434.9 L1180 440.5 L1200 445.2 L1220 448.8 L1240 451.4 L1260 452.9 L1280 453.4 L1300 453.2 L1320 452.4 L1340 451.2 L1360 449.9 L1380 448.8 L1400 447.9 L1420 447.4 L1440 447.4 L1460 447.7 L1480 448.4 L1500 449.2 L1520 449.9 L1540 450.4 L1560 450.3 L1580 449.4 L1600 447.7" fill="none" stroke="url(#wg)" stroke-width="1.4" stroke-opacity="0.22" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;-300 0;0 0" dur="26s" repeatCount="indefinite"/></path></g>
 
-  <g class="in"><g transform="translate(56,52)">
-    <rect width="214" height="30" rx="15" fill="#0f2f26" stroke="#1d5c47"/>
-    <circle cx="18" cy="15" r="5" fill="#34d399"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
-    <text x="32" y="20" class="mono" font-size="13" fill="#6ee7b7" letter-spacing="1">OPEN TO WORK · NEW YORK</text>
-  </g></g>
-  <g class="in i2">
-    <text x="52" y="160" class="sans" font-size="80" font-weight="800" letter-spacing="-2.5" fill="url(#name)">Vatsal Roy</text>
   </g>
-  <g class="in i3">
-    <text x="56" y="204" class="sans" font-size="25" font-weight="700" fill="#e2e8f0">AI / ML Engineer <tspan fill="#5eead4">·</tspan> Forward Deployed Engineer</text>
-    <text x="56" y="242" class="sans" font-size="19" fill="#94a3b8">I build AI that has to work: LLM agents, code models and forecasts,</text>
-    <text x="56" y="268" class="sans" font-size="19" fill="#94a3b8">then prove it with the number the customer cares about.</text>
+  <rect x=".5" y=".5" width="1199" height="419" rx="24" fill="none" stroke="#24324f"/>
+  <g transform="translate(72,50)">
+    <rect width="166" height="32" rx="16" fill="#052e26" fill-opacity=".8" stroke="#34d399" stroke-opacity=".55"/>
+    <circle cx="18" cy="16" r="4.5" fill="#34d399"/>
+    <circle cx="18" cy="16" r="4.5" fill="none" stroke="#34d399"><animate attributeName="r" values="4.5;11" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.2s" repeatCount="indefinite"/></circle>
+    <text x="32" y="21" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="700" fill="#6ee7b7" letter-spacing="1.6">OPEN TO WORK</text>
   </g>
-  <g class="in i4 mono" font-size="14">
-    <g transform="translate(56,302)"><rect width="106" height="32" rx="16" fill="#0f2a3d" stroke="#1d4e6b"/><text x="53.0" y="21" text-anchor="middle" fill="#7dd3fc">LLM agents</text></g><g transform="translate(170,302)"><rect width="70" height="32" rx="16" fill="#0f2f26" stroke="#1d5c47"/><text x="35.0" y="21" text-anchor="middle" fill="#6ee7b7">Evals</text></g><g transform="translate(248,302)"><rect width="136" height="32" rx="16" fill="#1f2a10" stroke="#3f5a1d"/><text x="68.0" y="21" text-anchor="middle" fill="#bef264">Model training</text></g><g transform="translate(392,302)"><rect width="114" height="32" rx="16" fill="#0f2d2b" stroke="#1d5c57"/><text x="57.0" y="21" text-anchor="middle" fill="#5eead4">Forecasting</text></g><g transform="translate(514,302)"><rect width="120" height="32" rx="16" fill="#3a2a10" stroke="#6b4e1d"/><text x="60.0" y="21" text-anchor="middle" fill="#fcd34d">Shipping apps</text></g>
+  <text x="68" y="168" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-3" fill="#ffffff">Vatsal Roy</text>
+  <text x="72" y="210" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="600" fill="#cbd5e1">AI / ML Engineer <tspan fill="#475569">/</tspan> Forward Deployed Engineer</text>
+  <text x="72" y="250" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#94a3b8">I ship AI that holds up in front of real customers,</text><text x="72" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#94a3b8">and the evals that prove it<tspan fill="#5eead4" font-weight="700"></tspan>.</text>
+  <g transform="translate(72,302)"><rect width="95" height="28" rx="14" fill="#0b1220" fill-opacity=".7" stroke="#e2e8f0" stroke-opacity=".18"/><text x="48" y="19" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#cbd5e1">LLM agents</text></g><g transform="translate(175,302)"><rect width="59" height="28" rx="14" fill="#0b1220" fill-opacity=".7" stroke="#e2e8f0" stroke-opacity=".18"/><text x="29" y="19" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#cbd5e1">Evals</text></g><g transform="translate(242,302)"><rect width="124" height="28" rx="14" fill="#0b1220" fill-opacity=".7" stroke="#e2e8f0" stroke-opacity=".18"/><text x="62" y="19" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#cbd5e1">Model training</text></g><g transform="translate(374,302)"><rect width="103" height="28" rx="14" fill="#0b1220" fill-opacity=".7" stroke="#e2e8f0" stroke-opacity=".18"/><text x="51" y="19" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#cbd5e1">Forecasting</text></g><g transform="translate(485,302)"><rect width="117" height="28" rx="14" fill="#0b1220" fill-opacity=".7" stroke="#e2e8f0" stroke-opacity=".18"/><text x="59" y="19" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#cbd5e1">Shipping apps</text></g>
+  <g filter="url(#shadow)">
+    <rect x="636" y="40" width="516" height="300" rx="18" fill="#0b1324" fill-opacity=".72"/>
   </g>
-
-  <!-- eval terminal -->
-  <g transform="translate(0,0)">
-    <rect x="690" y="44" width="470" height="318" rx="14" fill="#060a14" fill-opacity=".85" stroke="#2a3a5c"/>
-    <path d="M690 84h470" stroke="#1e293b"/>
-    <circle cx="712" cy="64" r="6" fill="#f87171"/><circle cx="732" cy="64" r="6" fill="#fbbf24"/><circle cx="752" cy="64" r="6" fill="#34d399"/>
-    <text x="925" y="69" text-anchor="middle" class="mono" font-size="13" fill="#64748b">eval.log — pinned projects</text>
-    <text x="716" y="114" class="mono" font-size="15" fill="#94a3b8"><tspan fill="#5eead4">$</tspan> prove --pinned</text>
-    <g class="ln" style="animation-delay:0.50s">
-      <text x="716" y="148" class="mono" font-size="15"><tspan fill="#34d399">✓</tspan><tspan fill="#2dd4bf" dx="10">borrowed-time</tspan></text>
-      <text x="1138" y="148" text-anchor="end" class="mono" font-size="15" fill="#cbd5e1">44% cheaper upkeep</text></g><g class="ln" style="animation-delay:0.85s">
-      <text x="716" y="178" class="mono" font-size="15"><tspan fill="#34d399">✓</tspan><tspan fill="#a3e635" dx="10">fill-the-gap</tspan></text>
-      <text x="1138" y="178" text-anchor="end" class="mono" font-size="15" fill="#cbd5e1">~2× more gaps filled</text></g><g class="ln" style="animation-delay:1.20s">
-      <text x="716" y="208" class="mono" font-size="15"><tspan fill="#34d399">✓</tspan><tspan fill="#fb923c" dx="10">lakehouse-sql-eval</tspan></text>
-      <text x="1138" y="208" text-anchor="end" class="mono" font-size="15" fill="#cbd5e1">accuracy 46% → 82%</text></g><g class="ln" style="animation-delay:1.55s">
-      <text x="716" y="238" class="mono" font-size="15"><tspan fill="#34d399">✓</tspan><tspan fill="#f472b6" dx="10">quant-gate</tspan></text>
-      <text x="1138" y="238" text-anchor="end" class="mono" font-size="15" fill="#cbd5e1">45 LLM files gated</text></g><g class="ln" style="animation-delay:1.90s">
-      <text x="716" y="268" class="mono" font-size="15"><tspan fill="#34d399">✓</tspan><tspan fill="#fbbf24" dx="10">keep-it-warm</tspan></text>
-      <text x="1138" y="268" text-anchor="end" class="mono" font-size="15" fill="#cbd5e1">hidden 2.6× cost found</text></g><g class="ln" style="animation-delay:2.25s">
-      <text x="716" y="298" class="mono" font-size="15"><tspan fill="#34d399">✓</tspan><tspan fill="#38bdf8" dx="10">agent-bench</tspan></text>
-      <text x="1138" y="298" text-anchor="end" class="mono" font-size="15" fill="#cbd5e1">98% said done, 65% real</text></g>
-    <g class="ln" style="animation-delay:2.60s">
-      <line x1="716" y1="314" x2="1134" y2="314" stroke="#1e293b"/>
-      <text x="716" y="340" class="mono" font-size="15" fill="#34d399">6/6 passed <tspan fill="#64748b">· every claim has a repo</tspan><tspan class="cur" fill="#5eead4"> ▍</tspan></text>
+  <rect x="636" y="40" width="516" height="300" rx="18" fill="url(#glass)"/>
+  <rect x="636.5" y="40.5" width="515" height="299" rx="17.5" fill="none" stroke="url(#rim)"/>
+  <circle cx="660" cy="64" r="5.5" fill="#f87171" fill-opacity=".9"/><circle cx="678" cy="64" r="5.5" fill="#fbbf24" fill-opacity=".9"/><circle cx="696" cy="64" r="5.5" fill="#34d399" fill-opacity=".9"/>
+  <text x="1130" y="69" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#64748b" letter-spacing="1">EVAL.LOG</text>
+  <line x1="637" y1="86" x2="1151" y2="86" stroke="#ffffff" stroke-opacity=".07"/>
+  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.46;1" dur="0.65s" fill="freeze"/>
+      <circle cx="664" cy="113" r="6" fill="#2dd4bf" fill-opacity=".18"/><circle cx="664" cy="113" r="2.6" fill="#2dd4bf"/>
+      <text x="680" y="118" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#e2e8f0">borrowed-time</text>
+      <text x="1078" y="118" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#2dd4bf">44% cheaper upkeep</text>
+      <text x="1130" y="118" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#34d399">PASS</text>
+    </g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.62;1" dur="0.93s" fill="freeze"/>
+      <circle cx="664" cy="144" r="6" fill="#a3e635" fill-opacity=".18"/><circle cx="664" cy="144" r="2.6" fill="#a3e635"/>
+      <text x="680" y="149" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#e2e8f0">fill-the-gap</text>
+      <text x="1078" y="149" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#a3e635">~2× more gaps filled</text>
+      <text x="1130" y="149" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#34d399">PASS</text>
+    </g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.71;1" dur="1.21s" fill="freeze"/>
+      <circle cx="664" cy="175" r="6" fill="#fb923c" fill-opacity=".18"/><circle cx="664" cy="175" r="2.6" fill="#fb923c"/>
+      <text x="680" y="180" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#e2e8f0">lakehouse-sql-eval</text>
+      <text x="1078" y="180" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#fb923c">accuracy 46% → 82%</text>
+      <text x="1130" y="180" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#34d399">PASS</text>
+    </g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.77;1" dur="1.49s" fill="freeze"/>
+      <circle cx="664" cy="206" r="6" fill="#f472b6" fill-opacity=".18"/><circle cx="664" cy="206" r="2.6" fill="#f472b6"/>
+      <text x="680" y="211" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#e2e8f0">quant-gate</text>
+      <text x="1078" y="211" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#f472b6">45 LLM files gated</text>
+      <text x="1130" y="211" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#34d399">PASS</text>
+    </g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.80;1" dur="1.77s" fill="freeze"/>
+      <circle cx="664" cy="237" r="6" fill="#fbbf24" fill-opacity=".18"/><circle cx="664" cy="237" r="2.6" fill="#fbbf24"/>
+      <text x="680" y="242" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#e2e8f0">keep-it-warm</text>
+      <text x="1078" y="242" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#fbbf24">hidden 2.6× cost found</text>
+      <text x="1130" y="242" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#34d399">PASS</text>
+    </g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.83;1" dur="2.05s" fill="freeze"/>
+      <circle cx="664" cy="268" r="6" fill="#38bdf8" fill-opacity=".18"/><circle cx="664" cy="268" r="2.6" fill="#38bdf8"/>
+      <text x="680" y="273" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#e2e8f0">agent-reliability</text>
+      <text x="1078" y="273" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#38bdf8">98% said done, 65% real</text>
+      <text x="1130" y="273" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#34d399">PASS</text>
     </g>
-  </g>
+  <line x1="658" y1="293" x2="1130" y2="293" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="658" y="311" width="354" height="6" rx="3" fill="#ffffff" fill-opacity=".08"/>
+  <rect x="658" y="311" width="354" height="6" rx="3" fill="url(#prog)"><animate attributeName="width" values="0;354" dur="1.98s" fill="freeze"/></rect>
+  <text x="1130" y="319" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="700" fill="#34d399">6/6 passed</text>
+
 </svg>

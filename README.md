@@ -1,5 +1,5 @@
 <a href="https://vatsal-roy-portfolio.vercel.app">
-  <img src="assets/header.svg" width="100%" alt="Vatsal Roy · AI / ML Engineer · Forward Deployed Engineer · Open to work, New York. I build AI that has to work: LLM agents, code models and forecasts, then prove it with the number the customer cares about."/>
+  <img src="assets/header.svg" width="100%" alt="Vatsal Roy · AI / ML Engineer / Forward Deployed Engineer · Open to work. I ship AI that holds up in front of real customers, and the evals that prove it."/>
 </a>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 <img src="assets/stats.svg" width="100%" alt="44% cheaper maintenance than the best fixed schedule · ~2× more code gaps filled exactly right · +36 pts text-to-SQL accuracy from a semantic layer · 45 compressed LLMs gated"/>
 
-<img src="assets/pillars.svg" width="100%" alt="Build: models and products · Prove: evals that bite · Ship: with the customer"/>
+<img src="assets/pillars.svg" width="100%" alt="Build: models and products (borrowed-time, fill-the-gap) · Prove: evals that bite (lakehouse-sql-eval, agent-reliability-bench) · Ship: with the customer (quant-gate, live demos)"/>
 
 <br/>
 
